@@ -44,11 +44,13 @@ Me gusta convertir datos públicos en respuestas claras: limpio y transformo dat
 
 ## 📂 Proyectos destacados
 
-| Proyecto | Qué analiza | Herramientas | Enlaces |
+| Proyecto | De qué se trata | Herramientas | Enlaces |
 |---|---|---|---|
 | **Inflación y salarios · Argentina (2017–2024)** | Cuánto poder de compra perdieron los salarios frente a la inflación, por sector. | Python · Excel · Tableau | [Repo](https://github.com/MaycoLC/inflacion-salarios-argentina) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/InflacinySalariosenArgentinaMaycoCorrea/Presentacin) |
 | **Índice de envejecimiento · San Luis** | Cómo envejeció cada departamento de San Luis entre los censos 1980 y 2022. | Excel · Power Query · MySQL · Tableau | [Repo](https://github.com/MaycoLC/IE-SanLuis-Portfolio) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/IE-SanLuis-Envejecimiento-Censos/Dashboard1) |
 | **Tasa de suicidios · Argentina y San Luis** | Diagnóstico de una problemática de salud pública y de los límites de los datos disponibles. | Python · Excel · Tableau | [Repo](https://github.com/MaycoLC/TasaSuicidios_SanLuis) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/TasadeSuicidios-AnlisisArgentinaySanLuispordepartamentos/Presentacin) |
+| **Sistema de gestión Bordó** | Plataforma web multiempresa para gestionar productos, stock en varios depósitos, compras, ventas, clientes, finanzas internas y reportes, con roles y permisos por empresa. | React · TypeScript · Supabase (PostgreSQL) · Cloudflare | [Repo](https://github.com/MaycoLC/bordo-gestion) · [En el portafolio](https://maycolc.github.io/#web) |
+| **Sitio para inmobiliaria (demo)** | Catálogo de propiedades con buscador, contacto directo por WhatsApp y panel privado para cargar y editar propiedades. | Next.js · Vercel | [Demo](https://inmobiliaria-demo-rose.vercel.app) |
 
 <!--
   Opcional: fijá estos 3 repositorios en tu perfil
