@@ -11,16 +11,16 @@
 
 </div>
 
-## 👋 Hola, soy Mayco
+## 👋🏻 Hola, soy Mayco
 
 Estudiante de **3° año de Ciencias de la Computación** en la Universidad Nacional de San Luis 🇦🇷 y **Técnico en Informática Profesional y Personal**.
 
-Me gusta convertir datos públicos en respuestas claras: limpio y transformo datos con **Python** y **Excel**, los consulto con **SQL** y los presento en **dashboards interactivos de Tableau**.
+Me gusta convertir datos públicos en respuestas claras: limpio y transformo datos con **Python** y **Excel**, los consulto con **SQL** y los presento en **dashboards interactivos de Tableau**. Además, realizó sitios a medida para negocios, de punta a punta: diseño y desarrollo, base de datos, hosting y dominio.
 
-- 📊 Trabajo con datos oficiales de Argentina (INDEC, censos, estadísticas provinciales).
-- 🧹 Me ocupo de la calidad del dato: limpieza, normalización y documentación de cada decisión.
-- 🎓 Google Data Analytics Professional Certificate · IBM Data Analytics (Coursera).
-- 🌱 Ahora mismo aprendiendo más sobre análisis de datos y visualización.
+- Trabajo con datos oficiales de Argentina (INDEC, censos, estadísticas provinciales).
+- Me ocupo de la calidad del dato: limpieza, normalización y documentación de cada decisión.
+- Google Data Analytics Professional Certificate · IBM Data Analytics (Coursera).
+- Ahora mismo aprendiendo más sobre análisis de datos, visualización y desarrollo web.
 
 ---
 
@@ -46,8 +46,8 @@ Me gusta convertir datos públicos en respuestas claras: limpio y transformo dat
 
 | Proyecto | Qué analiza | Herramientas | Enlaces |
 |---|---|---|---|
-| **📉 Inflación y salarios · Argentina (2017–2024)** | Cuánto poder de compra perdieron los salarios frente a la inflación, por sector. | Python · Excel · Tableau | [Repo](https://github.com/MaycoLC/inflacion-salarios-argentina) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/InflacinySalariosenArgentinaMaycoCorrea/Presentacin) |
-| **👥 Índice de envejecimiento · San Luis** | Cómo envejeció cada departamento de San Luis entre los censos 1980 y 2022. | Excel · Power Query · MySQL · Tableau | [Repo](https://github.com/MaycoLC/IE-SanLuis-Portfolio) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/IE-SanLuis-Envejecimiento-Censos/Dashboard1) |
+| **Inflación y salarios · Argentina (2017–2024)** | Cuánto poder de compra perdieron los salarios frente a la inflación, por sector. | Python · Excel · Tableau | [Repo](https://github.com/MaycoLC/inflacion-salarios-argentina) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/InflacinySalariosenArgentinaMaycoCorrea/Presentacin) |
+| **Índice de envejecimiento · San Luis** | Cómo envejeció cada departamento de San Luis entre los censos 1980 y 2022. | Excel · Power Query · MySQL · Tableau | [Repo](https://github.com/MaycoLC/IE-SanLuis-Portfolio) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/IE-SanLuis-Envejecimiento-Censos/Dashboard1) |
 | **Tasa de suicidios · Argentina y San Luis** | Diagnóstico de una problemática de salud pública y de los límites de los datos disponibles. | Python · Excel · Tableau | [Repo](https://github.com/MaycoLC/TasaSuicidios_SanLuis) · [Dashboard](https://public.tableau.com/app/profile/mayco.luciano.correa/viz/TasadeSuicidios-AnlisisArgentinaySanLuispordepartamentos/Presentacin) |
 
 <!--
@@ -56,21 +56,6 @@ Me gusta convertir datos públicos en respuestas claras: limpio y transformo dat
 -->
 
 ---
-
-## 📈 Estadísticas en GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MaycoLC&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&locale=es&title_color=0F766E&icon_color=14B8A6&text_color=444444&bg_color=00000000" alt="Estadísticas de GitHub de MaycoLC"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaycoLC&layout=compact&hide_border=true&locale=es&title_color=0F766E&text_color=444444&bg_color=00000000" alt="Lenguajes más usados"/>
-
-<img src="https://streak-stats.demolab.com?user=MaycoLC&hide_border=true&locale=es&background=00000000&ring=0F766E&fire=14B8A6&currStreakLabel=0F766E" alt="Racha de contribuciones"/>
-
-</div>
-
----
-
-<div align="center">
 
 📫 ¿Querés charlar sobre datos? Escribime a **maycoluciano12@gmail.com** o visitá mi **[portafolio](https://maycolc.github.io)**.
 
